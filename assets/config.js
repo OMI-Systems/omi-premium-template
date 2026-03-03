@@ -1,10 +1,10 @@
 window.SITE_CONFIG = {
   brand: {
     name: "Nombre del Negocio",
-    shortMark: "PM",
+    shortMark: "NB",
   },
   location: {
-    city: "Puebla",
+    city: "Ciudad",
     coverage: "Ciudad y alrededores",
   },
   whatsapp: {
@@ -13,8 +13,8 @@ window.SITE_CONFIG = {
       "Mensaje generico",
   },
   seo: {
-    title: "Peceras & Muebles Puebla | Peceras personalizadas y muebles a medida",
+    title: "Nombre del negocio | Servicio en Ciudad",
     description:
-      "Peceras personalizadas, muebles a medida, instalación y mantenimiento en Puebla y alrededores. Cotiza por WhatsApp.",
+      "Servicio profesional en ciudad y alrededores. cotiza por whatsapp.",
   },
 };
