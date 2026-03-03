@@ -1,16 +1,16 @@
 window.SITE_CONFIG = {
   brand: {
-    name: "Peceras & Muebles Puebla",
+    name: "Nombre del Negocio",
     shortMark: "PM",
   },
   location: {
     city: "Puebla",
-    coverage: "Puebla y alrededores",
+    coverage: "Ciudad y alrededores",
   },
   whatsapp: {
-    number: "522212810388",
+    number: "5200000000",
     message:
-      "Hola, quiero una cotización. Busco: Pecera / Mueble / Mantenimiento. Estoy en: _. Medidas: __. Presupuesto: ___.",
+      "Mensaje generico",
   },
   seo: {
     title: "Peceras & Muebles Puebla | Peceras personalizadas y muebles a medida",
